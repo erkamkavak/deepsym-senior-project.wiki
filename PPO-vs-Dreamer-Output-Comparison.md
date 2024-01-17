@@ -19,7 +19,7 @@ https://github.com/erkamkavak/deepsym-senior-project/assets/70749779/f2b56aac-fb
 
 ### Dreamer video outputs
 
-https://github.com/erkamkavak/deepsym-senior-project/assets/70749779/7725f75e-c0c4-4771-b38e-605cc312d74a
+https://github.com/erkamkavak/deepsym-senior-project/assets/70749779/d9d94bdb-7a8d-4e24-8c44-229ef7e7a6b1
 
 https://github.com/erkamkavak/deepsym-senior-project/assets/70749779/08f3b31a-2d2f-4717-8d6c-81f19cd90329
 
